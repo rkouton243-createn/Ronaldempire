@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RONALD EMPIRE - Payment avant Satisfaction</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0f172a;
+            color: #f8fafc;
+        }
+
+        .gold-gradient {
+            background: linear-gradient(135deg, #fbbf24 0%, #d97706 100%);
+        }
+
+        .card-shadow {
+            transition: all 0.3s ease;
+            border: 1px solid rgba(251, 191, 36, 0.1);
+        }
+
+        .card-shadow:hover {
+            transform: translateY(-5px);
+            border-color: rgba(251, 191, 36, 0.5);
+            box-shadow: 0 10px 25px -5px rgba(251, 191, 36, 0.2);
+        }
+
+        .modal-overlay {
+            background-color: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(5px);
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 100;
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="bg-slate-900">
+
+    <!-- Header -->
+    <header class="sticky top-0 z-40 bg-slate-900/80 backdrop-blur-md border-b border-slate-800">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold tracking-tighter text-amber-500">RONALD <span class="text-white">EMPIRE</span></h1>
+            <div class="hidden md:flex space-x-6 text-sm font-medium">
+                <a href="#formations" class="hover:text-amber-500 transition">Formations</a>
+                <a href="#comptes" class="hover:text-amber-500 transition">Comptes</a>
+                <a href="#services" class="hover:text-amber-500 transition">Services</a>
+                <a href="#numeros" class="hover:text-amber-500 transition">Numéros</a>
+            </div>
+            <a href="tel:+2290190110479" class="bg-amber-500 text-slate-900 px-4 py-2 rounded-full text-xs font-bold hover:bg-amber-400 transition">
+                CONTACTER
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative py-12 px-4 text-center overflow-hidden">
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute top-10 left-10 w-64 h-64 bg-amber-500 rounded-full blur-[100px]"></div>
+        </div>
+        <div class="container mx-auto">
+            <h2 class="text-4xl md:text-6xl font-extrabold mb-4">LE SOMMET DU DIGITAL</h2>
+            <p class="text-amber-500 text-xl font-semibold mb-6 italic">"Payment avant Satisfaction"</p>
+            <p class="max-w-2xl mx-auto text-slate-400 mb-8">Propulse ton business avec les meilleurs outils, comptes certifiés et formations stratégiques pour l'Afrique.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <a href="#promo" class="gold-gradient text-slate-900 px-8 py-3 rounded-lg font-bold">Voir les Promos</a>
+                <a href="https://chat.whatsapp.com/KLBQP5A9R3a4APRNQvfg54?mode=gi_t" class="bg-slate-800 border border-slate-700 px-8 py-3 rounded-lg font-bold">Rejoindre la Communauté</a>
+            </div>
+        </div>
+    </section>
+
+    <main class="container mx-auto px-4 pb-20">
+        
+        <!-- Formations Section -->
+        <section id="formations" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 flex items-center">
+                <span class="w-8 h-1 bg-amber-500 mr-3"></span> NOS FORMATIONS
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Item 1 -->
+                <div class="bg-slate-800 p-6 rounded-2xl card-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="text-amber-500 mb-2"><i class="fas fa-graduation-cap fa-2x"></i></div>
+                        <h4 class="text-xl font-bold mb-2">Réussir la Vente Digitale en Afrique (2026)</h4>
+                        <p class="text-slate-400 text-sm mb-4">Base technique et plateformes de paiement.</p>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold mb-4">2 500 FCFA</div>
+                        <button onclick="order('Formation Réussir la Vente Digitale', '2500 FCFA')" class="w-full py-3 bg-amber-500 text-slate-900 font-bold rounded-xl hover:bg-amber-400 transition">ACHETER</button>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="bg-slate-800 p-6 rounded-2xl card-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="text-amber-500 mb-2"><i class="fas fa-users fa-2x"></i></div>
+                        <h4 class="text-xl font-bold mb-2">Guide des Communautés & Réseautage</h4>
+                        <p class="text-slate-400 text-sm mb-4">Répertoire complet des liens et groupes clients.</p>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold mb-4">2 500 FCFA</div>
+                        <button onclick="order('Guide des Communautés', '2500 FCFA')" class="w-full py-3 bg-amber-500 text-slate-900 font-bold rounded-xl hover:bg-amber-400 transition">ACHETER</button>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="bg-slate-800 p-6 rounded-2xl card-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="text-amber-500 mb-2"><i class="fas fa-calendar-alt fa-2x"></i></div>
+                        <h4 class="text-xl font-bold mb-2">Stratégie de Contenu 30 Jours</h4>
+                        <p class="text-slate-400 text-sm mb-4">Calendrier quotidien pour tes réseaux sociaux.</p>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold mb-4">1 500 FCFA</div>
+                        <button onclick="order('Stratégie de Contenu 30 Jours', '1500 FCFA')" class="w-full py-3 bg-amber-500 text-slate-900 font-bold rounded-xl hover:bg-amber-400 transition">ACHETER</button>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="bg-slate-800 p-6 rounded-2xl card-shadow flex flex-col justify-between">
+                    <div>
+                        <div class="text-amber-500 mb-2"><i class="fab fa-telegram fa-2x"></i></div>
+                        <h4 class="text-xl font-bold mb-2">Formation Telegram</h4>
+                        <p class="text-slate-400 text-sm mb-4">Création de compte et bots automatisés.</p>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold mb-4">3 500 FCFA</div>
+                        <button onclick="order('Formation Telegram Bots', '3500 FCFA')" class="w-full py-3 bg-amber-500 text-slate-900 font-bold rounded-xl hover:bg-amber-400 transition">ACHETER</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comptes Section -->
+        <section id="comptes" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 flex items-center">
+                <span class="w-8 h-1 bg-amber-500 mr-3"></span> COMPTES MONÉTISÉS & PRO
+            </h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 text-center">
+                    <i class="fab fa-tiktok text-3xl mb-2"></i>
+                    <h5 class="text-sm font-bold mb-1">TikTok Monétisé</h5>
+                    <p class="text-amber-500 font-bold text-sm mb-3">3 000 FCFA</p>
+                    <button onclick="order('Compte TikTok Monétisé', '3000 FCFA')" class="text-xs bg-white text-black px-3 py-1 rounded font-bold">COMMANDER</button>
+                </div>
+                <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 text-center">
+                    <i class="fab fa-tiktok text-3xl mb-2 text-blue-400"></i>
+                    <h5 class="text-sm font-bold mb-1">TikTok PRO</h5>
+                    <p class="text-amber-500 font-bold text-sm mb-3">1 500 FCFA</p>
+                    <button onclick="order('Compte TikTok Pro', '1500 FCFA')" class="text-xs bg-white text-black px-3 py-1 rounded font-bold">COMMANDER</button>
+                </div>
+                <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 text-center">
+                    <i class="fab fa-facebook text-3xl mb-2 text-blue-600"></i>
+                    <h5 class="text-sm font-bold mb-1">Facebook Monétisé</h5>
+                    <p class="text-amber-500 font-bold text-sm mb-3">2 500 FCFA</p>
+                    <button onclick="order('Compte Facebook Monétisé', '2500 FCFA')" class="text-xs bg-white text-black px-3 py-1 rounded font-bold">COMMANDER</button>
+                </div>
+                <div class="bg-slate-800 p-4 rounded-xl border border-slate-700 text-center">
+                    <i class="fab fa-youtube text-3xl mb-2 text-red-600"></i>
+                    <h5 class="text-sm font-bold mb-1">Youtube Monétisé</h5>
+                    <p class="text-amber-500 font-bold text-sm mb-3">3 000 FCFA</p>
+                    <button onclick="order('Compte YouTube Monétisé', '3000 FCFA')" class="text-xs bg-white text-black px-3 py-1 rounded font-bold">COMMANDER</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services & Tools -->
+        <section id="services" class="mb-16">
+            <h3 class="text-2xl font-bold mb-8 flex items-center">
+                <span class="w-8 h-1 bg-amber-500 mr-3"></span> SERVICES & OUTILS
+            </h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Vidéo Virale -->
+                <div class="bg-slate-800 p-6 rounded-2xl flex items-center space-x-4">
+                    <div class="bg-amber-500/10 p-4 rounded-full text-amber-500"><i class="fas fa-bolt fa-lg"></i></div>
+                    <div class="flex-1">
+                        <h4 class="font-bold">Création Vidéo Virale (Shorts)</h4>
+                        <div class="flex space-x-2 mt-2">
+                            <button onclick="order('Vidéo Virale (Semaine)', '2000 FCFA')" class="text-[10px] border border-amber-500/30 px-2 py-1 rounded">2K/Semaine</button>
+                            <button onclick="order('Vidéo Virale (Mois)', '3000 FCFA')" class="text-[10px] border border-amber-500/30 px-2 py-1 rounded">3K/Mois</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sora GPT -->
+                <div class="bg-slate-800 p-6 rounded-2xl flex items-center space-x-4">
+                    <div class="bg-amber-500/10 p-4 rounded-full text-amber-500"><i class="fas fa-brain fa-lg"></i></div>
+                    <div class="flex-1">
+                        <h4 class="font-bold">Avoir Sora GPT</h4>
+                        <p class="text-amber-500 text-sm">2 500 FCFA</p>
+                        <button onclick="order('Sora GPT', '2500 FCFA')" class="mt-2 text-xs font-bold underline">ACTIVER</button>
+                    </div>
+                </div>
+
+                <!-- Bot WhatsApp -->
+                <div class="bg-slate-800 p-6 rounded-2xl flex items-center space-x-4">
+                    <div class="bg-amber-500/10 p-4 rounded-full text-amber-500"><i class="fab fa-whatsapp fa-lg"></i></div>
+                    <div class="flex-1">
+                        <h4 class="font-bold">Bot de vente WhatsApp</h4>
+                        <p class="text-amber-500 text-sm">1 500 FCFA</p>
+                        <button onclick="order('Bot de vente WhatsApp', '1500 FCFA')" class="mt-2 text-xs font-bold underline">COMMANDER</button>
+                    </div>
+                </div>
+
+                <!-- Boutique -->
+                <div id="promo" class="bg-amber-500/10 border border-amber-500/50 p-6 rounded-2xl flex items-center space-x-4">
+                    <div class="bg-amber-500 p-4 rounded-full text-slate-900"><i class="fas fa-store fa-lg"></i></div>
+                    <div class="flex-1">
+                        <h4 class="font-bold">Boutique en Ligne PROMO</h4>
+                        <p class="text-amber-500 text-sm">1 000 FCFA</p>
+                        <button onclick="order('Boutique en Ligne Promo', '1000 FCFA')" class="mt-2 text-xs font-bold underline">PROFITER</button>
+                    </div>
+                </div>
+
+                <!-- Exposé -->
+                <div class="bg-slate-800 p-6 rounded-2xl flex items-center space-x-4">
+                    <div class="bg-amber-500/10 p-4 rounded-full text-amber-500"><i class="fas fa-file-alt fa-lg"></i></div>
+                    <div class="flex-1">
+                        <h4 class="font-bold">Exposé Scolaire (Toute matière)</h4>
+                        <div class="flex flex-col space-y-1 mt-2">
+                            <button onclick="order('Exposé Simple', '1500 FCFA')" class="text-[10px] text-left hover:text-amber-500">Simple : 1500 F</button>
+                            <button onclick="order('Exposé + Mise en page', '2500 FCFA (+500 livraison)')" class="text-[10px] text-left hover:text-amber-500">Mise en page : 2500 F (+500 Livraison)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wallets -->
+                <div class="bg-slate-800 p-6 rounded-2xl flex items-center space-x-4">
+                    <div class="bg-amber-500/10 p-4 rounded-full text-amber-500"><i class="fas fa-wallet fa-lg"></i></div>
+                    <div class="flex-1 flex space-x-4">
+                        <div>
+                            <p class="text-[10px] text-slate-400">PayPal</p>
+                            <button onclick="order('Compte PayPal', '3000 FCFA')" class="font-bold">3 000 F</button>
+                        </div>
+                        <div>
+                            <p class="text-[10px] text-slate-400">Telegram</p>
+                            <button onclick="order('Service Telegram', '2500 FCFA')" class="font-bold">2 500 F</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Numéros Virtuels -->
+        <section id="numeros" class="mb-16">
+            <div class="bg-slate-800 rounded-3xl p-8 border-2 border-amber-500/20">
+                <div class="flex flex-col md:flex-row justify-between items-center mb-8">
+                    <div>
+                        <h3 class="text-3xl font-bold">Numéros Virtuels <span class="text-amber-500">Européens</span></h3>
+                        <p class="text-slate-400">Choisissez votre pays de destination (Sécurisé)</p>
+                    </div>
+                    <i class="fas fa-globe-europe text-5xl text-amber-500/30 mt-4 md:mt-0"></i>
+                </div>
+                
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-3">
+                    <script>
+                        const countries = [
+                            { n: 'France', p: '12€' }, { n: 'Allemagne', p: '15€' }, { n: 'Belgique', p: '10€' },
+                            { n: 'Espagne', p: '8€' }, { n: 'Italie', p: '9€' }, { n: 'Portugal', p: '7€' },
+                            { n: 'Suisse', p: '20€' }, { n: 'Royaume-Uni', p: '10€' }, { n: 'Pays-Bas', p: '12€' },
+                            { n: 'Suède', p: '14€' }, { n: 'Norvège', p: '18€' }, { n: 'Danemark', p: '15€' },
+                            { n: 'Finlande', p: '13€' }, { n: 'Autriche', p: '14€' }, { n: 'Pologne', p: '6€' },
+                            { n: 'Grèce', p: '8€' }, { n: 'Irlande', p: '11€' }, { n: 'Luxembourg', p: '19€' },
+                            { n: 'République Tchèque', p: '7€' }, { n: 'Hongrie', p: '6€' }, { n: 'Roumanie', p: '5€' },
+                            { n: 'Bulgarie', p: '5€' }, { n: 'Croatie', p: '9€' }, { n: 'Slovaquie', p: '8€' },
+                            { n: 'Slovénie', p: '10€' }, { n: 'Estonie', p: '12€' }, { n: 'Lettonie', p: '11€' },
+                            { n: 'Lituanie', p: '11€' }, { n: 'Chypre', p: '13€' }, { n: 'Malte', p: '14€' }
+                        ];
+                        
+                        document.write(countries.map(c => `
+                            <button onclick="order('Numéro Virtuel ${c.n}', '${c.p}')" class="bg-slate-900/50 hover:bg-amber-500 hover:text-slate-900 p-2 rounded text-[10px] font-bold transition flex justify-between items-center">
+                                <span>${c.n}</span>
+                                <span class="opacity-60">${c.p}</span>
+                            </button>
+                        `).join(''));
+                    </script>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pack Ultimate -->
+        <section class="mb-16">
+            <div class="gold-gradient p-8 rounded-3xl text-slate-900 flex flex-col md:flex-row items-center justify-between shadow-2xl shadow-amber-500/20">
+                <div class="mb-6 md:mb-0">
+                    <span class="bg-black/20 px-3 py-1 rounded-full text-xs font-bold">OFFRE LIMITÉE</span>
+                    <h3 class="text-3xl font-black mt-2">PACK FORMATION ULTIMATE</h3>
+                    <p class="font-medium opacity-80">TikTok + Facebook + Youtube + PayPal + TikTok Shop</p>
+                </div>
+                <div class="text-center md:text-right">
+                    <div class="text-sm line-through opacity-60">30 000 FCFA</div>
+                    <div class="text-4xl font-black mb-4">25 000 FCFA</div>
+                    <button onclick="order('Pack Formation Ultimate', '25000 FCFA')" class="bg-slate-900 text-white px-8 py-4 rounded-2xl font-black hover:scale-105 transition-transform">JE PRENDS LE PACK</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="text-center py-10 border-t border-slate-800">
+            <p class="text-amber-500 font-bold mb-4">RONALD EMPIRE © 2026</p>
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="https://chat.whatsapp.com/KLBQP5A9R3a4APRNQvfg54?mode=gi_t" class="bg-slate-800 w-12 h-12 flex items-center justify-center rounded-full hover:bg-green-600 transition">
+                    <i class="fab fa-whatsapp text-xl"></i>
+                </a>
+            </div>
+            <p class="text-slate-500 text-xs">Payment avant Satisfaction - Service Client +229 01 90 11 04 79</p>
+        </footer>
+    </main>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://chat.whatsapp.com/KLBQP5A9R3a4APRNQvfg54?mode=gi_t" class="whatsapp-float bg-green-500 w-16 h-16 flex items-center justify-center rounded-full shadow-2xl animate-bounce">
+        <i class="fab fa-whatsapp text-3xl text-white"></i>
+    </a>
+
+    <!-- Trending Popup -->
+    <div id="trendModal" class="fixed inset-0 z-50 modal-overlay flex items-center justify-center p-4 hidden">
+        <div class="bg-slate-800 w-full max-w-md rounded-3xl overflow-hidden shadow-2xl border border-amber-500/30">
+            <div class="p-6 bg-amber-500 text-slate-900 font-black flex justify-between items-center">
+                <span>🔥 TENDANCES DU MOMENT</span>
+                <button onclick="closeModal()" class="text-2xl">&times;</button>
+            </div>
+            <div class="p-6 space-y-4">
+                <!-- Canal+ -->
+                <div class="bg-sl
